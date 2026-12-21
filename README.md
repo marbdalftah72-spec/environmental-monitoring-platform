@@ -115,3 +115,14 @@ exporters, API/WSGI, CLI) with more than fifty tests.
 ## License
 
 MIT License.
+
+
+---
+
+## 🖼️ Project Snapshot
+
+![Environmental Monitoring cover](https://capsule-render.vercel.app/api?type=waving&color=0:11998e,100:38ef7d&height=160&section=header&text=Environmental%20Monitoring&fontSize=36&fontColor=ffffff&animation=fadeIn)
+
+![Environmental Monitoring repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=environmental-monitoring-platform&theme=tokyonight&hide_border=true)
+
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
