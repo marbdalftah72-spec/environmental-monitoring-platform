@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "environmental-monitoring-platform"
+version = "1.0.0"
+description = "Dependency-free environmental monitoring platform: stations, sensors, ingestion, alerts, forecasting, reporting"
+authors = [{ name = "Ammar (AI Engineer)" }]
+classifiers = ["License :: OSI Approved :: MIT License"]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+env-monitor = "env_monitor.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
