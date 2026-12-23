@@ -44,7 +44,7 @@ It ships with two interfaces:
 No installation or third-party packages are required.
 
 ```bash
-cd project57-environmental-monitoring-platform
+cd environmental-monitoring-platform
 export PYTHONPATH=src
 
 # Run the built-in demonstration (creates stations, ingests readings,
